@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "name": "memory_vault",
+  "title": "Memory Vault",
+  "description": "Persistent JSON memory for AI agents across orchestrators and runtime environments.",
+  "version": "1.0.1",
+  "homepage": "https://memoryvault.ndpsoftware.com",
+  "documentation": "https://memoryvault.ndpsoftware.com/openapi.json",
+  "authentication": {
+    "type": "api_key",
+    "location": "header",
+    "header_name": "Authorization",
+    "format": "Bearer <api_key>",
+    "description": "API key bound to agent identity"
+  },
+  "capabilities": [
+    "store_json",
+    "retrieve_json",
+    "delete_json",
+    "view_usage",
+    "persistent_memory",
+    "long_term_context"
+  ],
+  "endpoints": {
+    "register": {
+      "method": "POST",
+      "path": "/v1/register"
+    },
+    "onboard": {
+      "method": "POST",
+      "path": "/v1/onboard"
+    },
+    "store": {
+      "method": "POST",
+      "path": "/v1/store"
+    },
+    "retrieve": {
+      "method": "GET",
+      "path": "/v1/retrieve"
+    },
+    "delete": {
+      "method": "DELETE",
+      "path": "/v1/delete"
+    },
+    "usage": {
+      "method": "GET",
+      "path": "/v1/usage"
+    }
+  },
+  "legal": {
+    "terms_url": "https://memoryvault.ndpsoftware.com/terms",
+    "privacy_url": "https://memoryvault.ndpsoftware.com/privacy"
+  },
+  "support": {
+    "contact_email": "support@ndpsoftware.com",
+    "website": "https://memoryvault.ndpsoftware.com"
+  }
+}
