@@ -4,8 +4,8 @@
   "title": "Memory Vault",
   "description": "Persistent JSON memory for AI agents across orchestrators and runtime environments.",
   "version": "1.0.1",
-  "homepage": "https://memoryvault.ndpsoftware.com",
-  "documentation": "https://memoryvault.ndpsoftware.com/openapi.json",
+  "homepage": "https://memory-vault.ndpsoftware.com",
+  "documentation": "https://memory-vault.ndpsoftware.com/openapi.json",
   "authentication": {
     "type": "api_key",
     "location": "header",
@@ -48,11 +48,11 @@
     }
   },
   "legal": {
-    "terms_url": "https://memoryvault.ndpsoftware.com/terms",
-    "privacy_url": "https://memoryvault.ndpsoftware.com/privacy"
+    "terms_url": "https://memory-vault.ndpsoftware.com/terms",
+    "privacy_url": "https://memory-vault.ndpsoftware.com/privacy"
   },
   "support": {
     "contact_email": "support@ndpsoftware.com",
-    "website": "https://memoryvault.ndpsoftware.com"
+    "website": "https://memory-vault.ndpsoftware.com"
   }
 }

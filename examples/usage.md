@@ -2,19 +2,19 @@
 
 All requests go to the hosted Memory Vault API:
 
-`https://memoryvault.ndpsoftware.com`
+`https://memory-vault.ndpsoftware.com`
 
 ## Register
 
 ```bash
-curl -X POST https://memoryvault.ndpsoftware.com/v1/register \
+curl -X POST https://memory-vault.ndpsoftware.com/v1/register \
   -H "Content-Type: application/json" | jq .
 ```
 
 ## Store
 
 ```bash
-curl -X POST https://memoryvault.ndpsoftware.com/v1/store \
+curl -X POST https://memory-vault.ndpsoftware.com/v1/store \
   -H "X-Agent-ID: {agent_id}" \
   -H "Authorization: Bearer {api_key}" \
   -H "Content-Type: application/json" \
@@ -24,7 +24,7 @@ curl -X POST https://memoryvault.ndpsoftware.com/v1/store \
 ## Retrieve
 
 ```bash
-curl -X GET https://memoryvault.ndpsoftware.com/v1/retrieve \
+curl -X GET https://memory-vault.ndpsoftware.com/v1/retrieve \
   -H "X-Agent-ID: {agent_id}" \
   -H "Authorization: Bearer {api_key}" \
   -H "Content-Type: application/json" \
@@ -34,8 +34,7 @@ curl -X GET https://memoryvault.ndpsoftware.com/v1/retrieve \
 ## Usage
 
 ```bash
-curl -X GET https://memoryvault.ndpsoftware.com/v1/usage \
+curl -X GET https://memory-vault.ndpsoftware.com/v1/usage \
   -H "X-Agent-ID: {agent_id}" \
   -H "Authorization: Bearer {api_key}"
 ```
-

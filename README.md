@@ -20,9 +20,9 @@ This repo packages:
 ## Key links
 
 - Manifest: `/.well-known/mcp.json`
-- OpenAPI: `https://memoryvault.ndpsoftware.com/openapi.json`
-- Tool manifest: `https://memoryvault.ndpsoftware.com/tool.json`
-- Registry metadata: `https://memoryvault.ndpsoftware.com/registry.json`
+- OpenAPI: `https://memory-vault.ndpsoftware.com/openapi.json`
+- Tool manifest: `https://memory-vault.ndpsoftware.com/tool.json`
+- Registry metadata: `https://memory-vault.ndpsoftware.com/registry.json`
 
 ## Authentication
 
