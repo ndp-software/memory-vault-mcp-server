@@ -4,6 +4,8 @@ Docs and distribution repo for the hosted Memory Vault MCP service at `https://m
 
 Memory Vault remains a full REST API. MCP is optional, and direct REST integrations are still supported.
 
+[![smithery badge](https://smithery.ai/badge/ndpsoftware/memory-vault)](https://smithery.ai/servers/ndpsoftware/memory-vault)
+
 ## What this repo is
 
 This repo packages:
@@ -32,6 +34,7 @@ The MCP runtime is implemented in the `memory-vault` backend repository.
 - OpenAPI: `https://memory-vault.ndpsoftware.com/openapi.json`
 - Tool manifest: `https://memory-vault.ndpsoftware.com/tool.json`
 - Registry metadata: `https://memory-vault.ndpsoftware.com/registry.json`
+- Smithery server URL: `https://smithery.ai/servers/ndpsoftware/memory-vault`
 
 ## REST API (no MCP required)
 
