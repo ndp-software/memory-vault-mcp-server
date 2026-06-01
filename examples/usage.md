@@ -1,6 +1,10 @@
 # Example usage
 
-All requests go to the hosted Memory Vault API:
+The hosted MCP endpoint is:
+
+`https://memory-vault.ndpsoftware.com/mcp`
+
+For direct REST integrations (no MCP required), requests go to:
 
 `https://memory-vault.ndpsoftware.com`
 

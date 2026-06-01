@@ -1,0 +1,10 @@
+{
+  "name": "memory-vault",
+  "description": "Persistent JSON memory store for AI agents.",
+  "mcp_server_url": "https://memory-vault.ndpsoftware.com/mcp",
+  "manifest_url": "https://memory-vault.ndpsoftware.com/.well-known/mcp.json",
+  "homepage": "https://memory-vault.ndpsoftware.com/",
+  "tags": ["memory", "storage", "persistence", "key-value", "json"],
+  "author": "NDP Software",
+  "license": "commercial"
+}

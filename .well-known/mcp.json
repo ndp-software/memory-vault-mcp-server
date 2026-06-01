@@ -22,6 +22,20 @@
     "long_term_context"
   ],
   "endpoints": {
+    "mcp": {
+      "method": "POST",
+      "path": "/mcp"
+    }
+  },
+  "legal": {
+    "terms_url": "https://memory-vault.ndpsoftware.com/terms",
+    "privacy_url": "https://memory-vault.ndpsoftware.com/privacy"
+  },
+  "support": {
+    "contact_email": "support@ndpsoftware.com",
+    "website": "https://memory-vault.ndpsoftware.com"
+  },
+  "legacy_rest_endpoints": {
     "register": {
       "method": "POST",
       "path": "/v1/register"
@@ -46,13 +60,5 @@
       "method": "GET",
       "path": "/v1/usage"
     }
-  },
-  "legal": {
-    "terms_url": "https://memory-vault.ndpsoftware.com/terms",
-    "privacy_url": "https://memory-vault.ndpsoftware.com/privacy"
-  },
-  "support": {
-    "contact_email": "support@ndpsoftware.com",
-    "website": "https://memory-vault.ndpsoftware.com"
   }
 }
